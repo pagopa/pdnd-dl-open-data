@@ -1,6 +1,6 @@
 anno_mese,categoria,numero_transazioni
 2024-01,ACI,6936239
-2024-01,Altri enti territoriali,458747
+2024-01,Altri enti territoriali,458949
 2024-01,Comuni,4705462
 2024-01,Consorzi universitari,24356
 2024-01,Enti comunali,21287
@@ -18,9 +18,9 @@ anno_mese,categoria,numero_transazioni
 2024-01,Scuola,1713813
 2024-01,Tutte,38964041
 2024-01,Università,430391
-2024-01,Utility,12318895
+2024-01,Utility,12318693
 2024-02,ACI,5251155
-2024-02,Altri enti territoriali,356063
+2024-02,Altri enti territoriali,356217
 2024-02,Comuni,3940721
 2024-02,Consorzi universitari,24716
 2024-02,Enti comunali,11721
@@ -38,9 +38,9 @@ anno_mese,categoria,numero_transazioni
 2024-02,Scuola,2323774
 2024-02,Tutte,35984100
 2024-02,Università,473930
-2024-02,Utility,11183461
+2024-02,Utility,11183307
 2024-03,ACI,3245138
-2024-03,Altri enti territoriali,365005
+2024-03,Altri enti territoriali,365168
 2024-03,Comuni,3986804
 2024-03,Consorzi universitari,26584
 2024-03,Enti comunali,22016
@@ -58,9 +58,9 @@ anno_mese,categoria,numero_transazioni
 2024-03,Scuola,2243220
 2024-03,Tutte,33644769
 2024-03,Università,540195
-2024-03,Utility,11869407
+2024-03,Utility,11869244
 2024-04,ACI,2831236
-2024-04,Altri enti territoriali,446432
+2024-04,Altri enti territoriali,446560
 2024-04,Comuni,4196575
 2024-04,Consorzi universitari,21107
 2024-04,Enti comunali,18451
@@ -78,9 +78,9 @@ anno_mese,categoria,numero_transazioni
 2024-04,Scuola,2081671
 2024-04,Tutte,33520574
 2024-04,Università,586470
-2024-04,Utility,12554714
+2024-04,Utility,12554586
 2024-05,ACI,5740260
-2024-05,Altri enti territoriali,437360
+2024-05,Altri enti territoriali,437565
 2024-05,Comuni,4705061
 2024-05,Consorzi universitari,21203
 2024-05,Enti comunali,19209
@@ -98,9 +98,9 @@ anno_mese,categoria,numero_transazioni
 2024-05,Scuola,1393393
 2024-05,Tutte,39715173
 2024-05,Università,646638
-2024-05,Utility,13701020
+2024-05,Utility,13700815
 2024-06,ACI,3590268
-2024-06,Altri enti territoriali,525696
+2024-06,Altri enti territoriali,525821
 2024-06,Comuni,4551340
 2024-06,Consorzi universitari,17564
 2024-06,Enti comunali,19767
@@ -118,9 +118,9 @@ anno_mese,categoria,numero_transazioni
 2024-06,Scuola,302171
 2024-06,Tutte,32738409
 2024-06,Università,400206
-2024-06,Utility,12172832
+2024-06,Utility,12172707
 2024-07,ACI,3231955
-2024-07,Altri enti territoriali,489657
+2024-07,Altri enti territoriali,489768
 2024-07,Comuni,5001053
 2024-07,Consorzi universitari,22509
 2024-07,Enti comunali,18839
@@ -138,9 +138,9 @@ anno_mese,categoria,numero_transazioni
 2024-07,Scuola,323747
 2024-07,Tutte,35517935
 2024-07,Università,421717
-2024-07,Utility,12904109
+2024-07,Utility,12903998
 2024-08,ACI,2445878
-2024-08,Altri enti territoriali,440199
+2024-08,Altri enti territoriali,440315
 2024-08,Comuni,3753451
 2024-08,Consorzi universitari,20063
 2024-08,Enti comunali,20505
@@ -158,9 +158,9 @@ anno_mese,categoria,numero_transazioni
 2024-08,Scuola,179861
 2024-08,Tutte,26260874
 2024-08,Università,427059
-2024-08,Utility,11218395
+2024-08,Utility,11218279
 2024-09,ACI,5762706
-2024-09,Altri enti territoriali,470468
+2024-09,Altri enti territoriali,470623
 2024-09,Comuni,4927559
 2024-09,Consorzi universitari,49779
 2024-09,Enti comunali,21145
@@ -178,9 +178,9 @@ anno_mese,categoria,numero_transazioni
 2024-09,Scuola,971647
 2024-09,Tutte,38239955
 2024-09,Università,1094615
-2024-09,Utility,13399782
+2024-09,Utility,13399627
 2024-10,ACI,3817765
-2024-10,Altri enti territoriali,426042
+2024-10,Altri enti territoriali,426175
 2024-10,Comuni,5227952
 2024-10,Consorzi universitari,64711
 2024-10,Enti comunali,16414
@@ -198,9 +198,9 @@ anno_mese,categoria,numero_transazioni
 2024-10,Scuola,2589224
 2024-10,Tutte,37088754
 2024-10,Università,784761
-2024-10,Utility,11861563
+2024-10,Utility,11861430
 2024-11,ACI,2810908
-2024-11,Altri enti territoriali,433274
+2024-11,Altri enti territoriali,433475
 2024-11,Comuni,5730939
 2024-11,Consorzi universitari,32675
 2024-11,Enti comunali,14671
@@ -218,9 +218,9 @@ anno_mese,categoria,numero_transazioni
 2024-11,Scuola,2301584
 2024-11,Tutte,34981302
 2024-11,Università,550443
-2024-11,Utility,11948537
+2024-11,Utility,11948336
 2024-12,ACI,3378844
-2024-12,Altri enti territoriali,405111
+2024-12,Altri enti territoriali,405418
 2024-12,Comuni,6356429
 2024-12,Consorzi universitari,24435
 2024-12,Enti comunali,27593
@@ -238,9 +238,9 @@ anno_mese,categoria,numero_transazioni
 2024-12,Scuola,1218637
 2024-12,Tutte,35464596
 2024-12,Università,525246
-2024-12,Utility,12581749
+2024-12,Utility,12581442
 2025-01,ACI,6907685
-2025-01,Altri enti territoriali,404136
+2025-01,Altri enti territoriali,404361
 2025-01,Comuni,4995483
 2025-01,Consorzi universitari,23720
 2025-01,Enti comunali,14649
@@ -258,9 +258,9 @@ anno_mese,categoria,numero_transazioni
 2025-01,Scuola,2051851
 2025-01,Tutte,40273724
 2025-01,Università,438609
-2025-01,Utility,12174791
+2025-01,Utility,12174566
 2025-02,ACI,5179029
-2025-02,Altri enti territoriali,410555
+2025-02,Altri enti territoriali,410749
 2025-02,Comuni,4269631
 2025-02,Consorzi universitari,22125
 2025-02,Enti comunali,11691
@@ -278,9 +278,9 @@ anno_mese,categoria,numero_transazioni
 2025-02,Scuola,2533373
 2025-02,Tutte,36920210
 2025-02,Università,516581
-2025-02,Utility,11088101
+2025-02,Utility,11087907
 2025-03,ACI,3445147
-2025-03,Altri enti territoriali,440251
+2025-03,Altri enti territoriali,440500
 2025-03,Comuni,4934714
 2025-03,Consorzi universitari,25435
 2025-03,Enti comunali,13346
@@ -298,9 +298,9 @@ anno_mese,categoria,numero_transazioni
 2025-03,Scuola,2568638
 2025-03,Tutte,37975889
 2025-03,Università,670058
-2025-03,Utility,12943043
+2025-03,Utility,12942794
 2025-04,ACI,3068368
-2025-04,Altri enti territoriali,396601
+2025-04,Altri enti territoriali,396829
 2025-04,Comuni,4753748
 2025-04,Consorzi universitari,20122
 2025-04,Enti comunali,21507
@@ -318,9 +318,9 @@ anno_mese,categoria,numero_transazioni
 2025-04,Scuola,1836205
 2025-04,Tutte,35093271
 2025-04,Università,514936
-2025-04,Utility,12350979
+2025-04,Utility,12350751
 2025-05,ACI,5636203
-2025-05,Altri enti territoriali,523089
+2025-05,Altri enti territoriali,523277
 2025-05,Comuni,5157884
 2025-05,Consorzi universitari,21210
 2025-05,Enti comunali,15598
@@ -338,9 +338,9 @@ anno_mese,categoria,numero_transazioni
 2025-05,Scuola,1363413
 2025-05,Tutte,41639083
 2025-05,Università,653127
-2025-05,Utility,14704049
+2025-05,Utility,14703861
 2025-06,ACI,3874670
-2025-06,Altri enti territoriali,603741
+2025-06,Altri enti territoriali,603807
 2025-06,Comuni,5169139
 2025-06,Consorzi universitari,20499
 2025-06,Enti comunali,12216
@@ -358,9 +358,9 @@ anno_mese,categoria,numero_transazioni
 2025-06,Scuola,311882
 2025-06,Tutte,35878348
 2025-06,Università,446521
-2025-06,Utility,12713227
+2025-06,Utility,12713161
 2025-07,ACI,3254937
-2025-07,Altri enti territoriali,589361
+2025-07,Altri enti territoriali,589412
 2025-07,Comuni,5560206
 2025-07,Consorzi universitari,29817
 2025-07,Enti comunali,9406
@@ -378,9 +378,9 @@ anno_mese,categoria,numero_transazioni
 2025-07,Scuola,332302
 2025-07,Tutte,36228895
 2025-07,Università,477182
-2025-07,Utility,11667992
+2025-07,Utility,11667941
 2025-08,ACI,2433065
-2025-08,Altri enti territoriali,736616
+2025-08,Altri enti territoriali,736667
 2025-08,Comuni,4155455
 2025-08,Consorzi universitari,23079
 2025-08,Enti comunali,10491
@@ -398,9 +398,9 @@ anno_mese,categoria,numero_transazioni
 2025-08,Scuola,196067
 2025-08,Tutte,28500832
 2025-08,Università,443238
-2025-08,Utility,11782110
+2025-08,Utility,11782059
 2025-09,ACI,5966523
-2025-09,Altri enti territoriali,526596
+2025-09,Altri enti territoriali,526732
 2025-09,Comuni,5803896
 2025-09,Consorzi universitari,55060
 2025-09,Enti comunali,9261
@@ -418,9 +418,9 @@ anno_mese,categoria,numero_transazioni
 2025-09,Scuola,1236774
 2025-09,Tutte,41263702
 2025-09,Università,1112244
-2025-09,Utility,13903746
+2025-09,Utility,13903610
 2025-10,ACI,3818148
-2025-10,Altri enti territoriali,449221
+2025-10,Altri enti territoriali,449316
 2025-10,Comuni,5926882
 2025-10,Consorzi universitari,61417
 2025-10,Enti comunali,11375
@@ -438,9 +438,9 @@ anno_mese,categoria,numero_transazioni
 2025-10,Scuola,2711577
 2025-10,Tutte,40101988
 2025-10,Università,808067
-2025-10,Utility,12745738
+2025-10,Utility,12745643
 2025-11,ACI,2825757
-2025-11,Altri enti territoriali,524433
+2025-11,Altri enti territoriali,524669
 2025-11,Comuni,6255722
 2025-11,Consorzi universitari,40971
 2025-11,Enti comunali,10982
@@ -458,9 +458,9 @@ anno_mese,categoria,numero_transazioni
 2025-11,Scuola,2298856
 2025-11,Tutte,36625404
 2025-11,Università,544208
-2025-11,Utility,12156968
+2025-11,Utility,12156732
 2025-12,ACI,3731974
-2025-12,Altri enti territoriali,632366
+2025-12,Altri enti territoriali,632561
 2025-12,Comuni,7153351
 2025-12,Consorzi universitari,27309
 2025-12,Enti comunali,9190
@@ -478,9 +478,9 @@ anno_mese,categoria,numero_transazioni
 2025-12,Scuola,1167723
 2025-12,Tutte,38174626
 2025-12,Università,558395
-2025-12,Utility,13226991
+2025-12,Utility,13226796
 2026-01,ACI,6826745
-2026-01,Altri enti territoriali,1042767
+2026-01,Altri enti territoriali,1043026
 2026-01,Comuni,5447863
 2026-01,Consorzi universitari,28350
 2026-01,Enti comunali,7571
@@ -498,9 +498,9 @@ anno_mese,categoria,numero_transazioni
 2026-01,Scuola,2035027
 2026-01,Tutte,42199699
 2026-01,Università,484681
-2026-01,Utility,12612247
+2026-01,Utility,12611988
 2026-02,ACI,5296093
-2026-02,Altri enti territoriali,472879
+2026-02,Altri enti territoriali,473142
 2026-02,Comuni,4712775
 2026-02,Consorzi universitari,26154
 2026-02,Enti comunali,8526
@@ -518,9 +518,9 @@ anno_mese,categoria,numero_transazioni
 2026-02,Scuola,2431508
 2026-02,Tutte,39287297
 2026-02,Università,535090
-2026-02,Utility,12188847
+2026-02,Utility,12188584
 2026-03,ACI,3678670
-2026-03,Altri enti territoriali,500036
+2026-03,Altri enti territoriali,500303
 2026-03,Comuni,5320809
 2026-03,Consorzi universitari,35559
 2026-03,Enti comunali,10454
@@ -538,9 +538,9 @@ anno_mese,categoria,numero_transazioni
 2026-03,Scuola,2543508
 2026-03,Tutte,41986197
 2026-03,Università,720872
-2026-03,Utility,15101903
+2026-03,Utility,15101636
 2026-04,ACI,2946934
-2026-04,Altri enti territoriali,463046
+2026-04,Altri enti territoriali,463298
 2026-04,Comuni,5102645
 2026-04,Consorzi universitari,32959
 2026-04,Enti comunali,10049
@@ -558,9 +558,9 @@ anno_mese,categoria,numero_transazioni
 2026-04,Scuola,2169586
 2026-04,Tutte,37378852
 2026-04,Università,538172
-2026-04,Utility,13255042
+2026-04,Utility,13254790
 2026-05,ACI,5569277
-2026-05,Altri enti territoriali,501828
+2026-05,Altri enti territoriali,502090
 2026-05,Comuni,5267625
 2026-05,Consorzi universitari,31860
 2026-05,Enti comunali,9809
@@ -578,9 +578,9 @@ anno_mese,categoria,numero_transazioni
 2026-05,Scuola,1215854
 2026-05,Tutte,42137811
 2026-05,Università,677059
-2026-05,Utility,14871313
+2026-05,Utility,14871051
 2026-06,ACI,3967038
-2026-06,Altri enti territoriali,635822
+2026-06,Altri enti territoriali,636063
 2026-06,Comuni,6552404
 2026-06,Consorzi universitari,27374
 2026-06,Enti comunali,10238
@@ -598,9 +598,9 @@ anno_mese,categoria,numero_transazioni
 2026-06,Scuola,302497
 2026-06,Tutte,40657498
 2026-06,Università,436877
-2026-06,Utility,15004921
+2026-06,Utility,15004680
 2026-07,ACI,3433785
-2026-07,Altri enti territoriali,526503
+2026-07,Altri enti territoriali,526987
 2026-07,Comuni,6900930
 2026-07,Consorzi universitari,38782
 2026-07,Enti comunali,9407
@@ -618,9 +618,9 @@ anno_mese,categoria,numero_transazioni
 2026-07,Scuola,319884
 2026-07,Tutte,41547823
 2026-07,Università,436993
-2026-07,Utility,14284459
+2026-07,Utility,14283975
 2026-08,ACI,2520780
-2026-08,Altri enti territoriali,505846
+2026-08,Altri enti territoriali,511992
 2026-08,Comuni,4814202
 2026-08,Consorzi universitari,28066
 2026-08,Enti comunali,8560
@@ -638,9 +638,9 @@ anno_mese,categoria,numero_transazioni
 2026-08,Scuola,193713
 2026-08,Tutte,30574737
 2026-08,Università,500040
-2026-08,Utility,12875672
+2026-08,Utility,12869526
 2026-09,ACI,5967338
-2026-09,Altri enti territoriali,583148
+2026-09,Altri enti territoriali,601549
 2026-09,Comuni,6282631
 2026-09,Consorzi universitari,58503
 2026-09,Enti comunali,9330
@@ -658,9 +658,9 @@ anno_mese,categoria,numero_transazioni
 2026-09,Scuola,1364018
 2026-09,Tutte,45050146
 2026-09,Università,1168371
-2026-09,Utility,15205101
+2026-09,Utility,15186700
 2026-10,ACI,3996363
-2026-10,Altri enti territoriali,505333
+2026-10,Altri enti territoriali,521477
 2026-10,Comuni,6370038
 2026-10,Consorzi universitari,62660
 2026-10,Enti comunali,10581
@@ -678,24 +678,24 @@ anno_mese,categoria,numero_transazioni
 2026-10,Scuola,2710284
 2026-10,Tutte,41824532
 2026-10,Università,751292
-2026-10,Utility,13703035
-2026-11,ACI,2580200
-2026-11,Altri enti territoriali,451734
-2026-11,Comuni,6636482
-2026-11,Consorzi universitari,39154
-2026-11,Enti comunali,8831
-2026-11,Enti provinciali,79
-2026-11,Enti regionali,438
-2026-11,"Ordini, collegi e consigli professionali",138597
-2026-11,Province,203576
-2026-11,Pubbliche amministrazioni centrali,9806394
-2026-11,Regioni,461657
-2026-11,Ricerca,1268
-2026-11,Salute centrale,512226
-2026-11,Salute locale,1260951
-2026-11,Salute regionale,742
-2026-11,Salute servizi,34851
-2026-11,Scuola,2291654
-2026-11,Tutte,37624741
-2026-11,Università,545197
-2026-11,Utility,12627623
+2026-10,Utility,13686891
+2026-11,ACI,2589395
+2026-11,Altri enti territoriali,470091
+2026-11,Comuni,6752860
+2026-11,Consorzi universitari,40006
+2026-11,Enti comunali,8950
+2026-11,Enti provinciali,80
+2026-11,Enti regionali,455
+2026-11,"Ordini, collegi e consigli professionali",139684
+2026-11,Province,205408
+2026-11,Pubbliche amministrazioni centrali,9924689
+2026-11,Regioni,466932
+2026-11,Ricerca,1299
+2026-11,Salute centrale,518526
+2026-11,Salute locale,1274052
+2026-11,Salute regionale,787
+2026-11,Salute servizi,35176
+2026-11,Scuola,2330905
+2026-11,Tutte,38119178
+2026-11,Università,564888
+2026-11,Utility,12771622
