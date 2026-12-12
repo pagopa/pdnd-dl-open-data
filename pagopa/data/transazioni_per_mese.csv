@@ -15,7 +15,7 @@ anno_mese,categoria,numero_transazioni
 2024-01,Salute locale,956406
 2024-01,Salute regionale,2432
 2024-01,Salute servizi,34545
-2024-01,Scuola,1713813
+2024-01,Scuola,1712754
 2024-01,Tutte,38964041
 2024-01,Università,430391
 2024-01,Utility,12318693
@@ -35,7 +35,7 @@ anno_mese,categoria,numero_transazioni
 2024-02,Salute locale,1007968
 2024-02,Salute regionale,979
 2024-02,Salute servizi,29359
-2024-02,Scuola,2323774
+2024-02,Scuola,2322954
 2024-02,Tutte,35984100
 2024-02,Università,473930
 2024-02,Utility,11183307
@@ -55,7 +55,7 @@ anno_mese,categoria,numero_transazioni
 2024-03,Salute locale,1043362
 2024-03,Salute regionale,1002
 2024-03,Salute servizi,32879
-2024-03,Scuola,2243220
+2024-03,Scuola,2243107
 2024-03,Tutte,33644769
 2024-03,Università,540195
 2024-03,Utility,11869244
@@ -75,7 +75,7 @@ anno_mese,categoria,numero_transazioni
 2024-04,Salute locale,1013247
 2024-04,Salute regionale,1836
 2024-04,Salute servizi,33465
-2024-04,Scuola,2081671
+2024-04,Scuola,2081544
 2024-04,Tutte,33520574
 2024-04,Università,586470
 2024-04,Utility,12554586
@@ -95,7 +95,7 @@ anno_mese,categoria,numero_transazioni
 2024-05,Salute locale,1093267
 2024-05,Salute regionale,4646
 2024-05,Salute servizi,32788
-2024-05,Scuola,1393393
+2024-05,Scuola,1393384
 2024-05,Tutte,39715173
 2024-05,Università,646638
 2024-05,Utility,13700815
@@ -115,7 +115,7 @@ anno_mese,categoria,numero_transazioni
 2024-06,Salute locale,928165
 2024-06,Salute regionale,2818
 2024-06,Salute servizi,30189
-2024-06,Scuola,302171
+2024-06,Scuola,302122
 2024-06,Tutte,32738409
 2024-06,Università,400206
 2024-06,Utility,12172707
@@ -135,7 +135,7 @@ anno_mese,categoria,numero_transazioni
 2024-07,Salute locale,921017
 2024-07,Salute regionale,1236
 2024-07,Salute servizi,29631
-2024-07,Scuola,323747
+2024-07,Scuola,323508
 2024-07,Tutte,35517935
 2024-07,Università,421717
 2024-07,Utility,12903998
@@ -155,7 +155,7 @@ anno_mese,categoria,numero_transazioni
 2024-08,Salute locale,715133
 2024-08,Salute regionale,4497
 2024-08,Salute servizi,22759
-2024-08,Scuola,179861
+2024-08,Scuola,179851
 2024-08,Tutte,26260874
 2024-08,Università,427059
 2024-08,Utility,11218279
@@ -175,7 +175,7 @@ anno_mese,categoria,numero_transazioni
 2024-09,Salute locale,934077
 2024-09,Salute regionale,3181
 2024-09,Salute servizi,29765
-2024-09,Scuola,971647
+2024-09,Scuola,971597
 2024-09,Tutte,38239955
 2024-09,Università,1094615
 2024-09,Utility,13399627
@@ -195,7 +195,7 @@ anno_mese,categoria,numero_transazioni
 2024-10,Salute locale,1069576
 2024-10,Salute regionale,963
 2024-10,Salute servizi,30374
-2024-10,Scuola,2589224
+2024-10,Scuola,2588992
 2024-10,Tutte,37088754
 2024-10,Università,784761
 2024-10,Utility,11861430
@@ -215,7 +215,7 @@ anno_mese,categoria,numero_transazioni
 2024-11,Salute locale,994838
 2024-11,Salute regionale,2776
 2024-11,Salute servizi,25218
-2024-11,Scuola,2301584
+2024-11,Scuola,2301031
 2024-11,Tutte,34981302
 2024-11,Università,550443
 2024-11,Utility,11948336
@@ -235,7 +235,7 @@ anno_mese,categoria,numero_transazioni
 2024-12,Salute locale,970330
 2024-12,Salute regionale,7922
 2024-12,Salute servizi,33576
-2024-12,Scuola,1218637
+2024-12,Scuola,1218280
 2024-12,Tutte,35464596
 2024-12,Università,525246
 2024-12,Utility,12581442
@@ -255,7 +255,7 @@ anno_mese,categoria,numero_transazioni
 2025-01,Salute locale,1104898
 2025-01,Salute regionale,10398
 2025-01,Salute servizi,37183
-2025-01,Scuola,2051851
+2025-01,Scuola,2050756
 2025-01,Tutte,40273724
 2025-01,Università,438609
 2025-01,Utility,12174566
@@ -275,7 +275,7 @@ anno_mese,categoria,numero_transazioni
 2025-02,Salute locale,1136341
 2025-02,Salute regionale,4556
 2025-02,Salute servizi,27617
-2025-02,Scuola,2533373
+2025-02,Scuola,2532827
 2025-02,Tutte,36920210
 2025-02,Università,516581
 2025-02,Utility,11087907
@@ -295,7 +295,7 @@ anno_mese,categoria,numero_transazioni
 2025-03,Salute locale,1237498
 2025-03,Salute regionale,355
 2025-03,Salute servizi,33502
-2025-03,Scuola,2568638
+2025-03,Scuola,2568465
 2025-03,Tutte,37975889
 2025-03,Università,670058
 2025-03,Utility,12942794
@@ -315,7 +315,7 @@ anno_mese,categoria,numero_transazioni
 2025-04,Salute locale,1127781
 2025-04,Salute regionale,719
 2025-04,Salute servizi,32477
-2025-04,Scuola,1836205
+2025-04,Scuola,1836164
 2025-04,Tutte,35093271
 2025-04,Università,514936
 2025-04,Utility,12350751
@@ -335,7 +335,7 @@ anno_mese,categoria,numero_transazioni
 2025-05,Salute locale,1231044
 2025-05,Salute regionale,2215
 2025-05,Salute servizi,28640
-2025-05,Scuola,1363413
+2025-05,Scuola,1363374
 2025-05,Tutte,41639083
 2025-05,Università,653127
 2025-05,Utility,14703861
@@ -355,7 +355,7 @@ anno_mese,categoria,numero_transazioni
 2025-06,Salute locale,1168089
 2025-06,Salute regionale,3800
 2025-06,Salute servizi,30292
-2025-06,Scuola,311882
+2025-06,Scuola,311776
 2025-06,Tutte,35878348
 2025-06,Università,446521
 2025-06,Utility,12713161
@@ -375,7 +375,7 @@ anno_mese,categoria,numero_transazioni
 2025-07,Salute locale,1208227
 2025-07,Salute regionale,7150
 2025-07,Salute servizi,32641
-2025-07,Scuola,332302
+2025-07,Scuola,332064
 2025-07,Tutte,36228895
 2025-07,Università,477182
 2025-07,Utility,11667941
@@ -395,7 +395,7 @@ anno_mese,categoria,numero_transazioni
 2025-08,Salute locale,925141
 2025-08,Salute regionale,3790
 2025-08,Salute servizi,23376
-2025-08,Scuola,196067
+2025-08,Scuola,196046
 2025-08,Tutte,28500832
 2025-08,Università,443238
 2025-08,Utility,11782059
@@ -415,7 +415,7 @@ anno_mese,categoria,numero_transazioni
 2025-09,Salute locale,1269562
 2025-09,Salute regionale,6683
 2025-09,Salute servizi,28297
-2025-09,Scuola,1236774
+2025-09,Scuola,1236769
 2025-09,Tutte,41263702
 2025-09,Università,1112244
 2025-09,Utility,13903610
@@ -435,7 +435,7 @@ anno_mese,categoria,numero_transazioni
 2025-10,Salute locale,1298705
 2025-10,Salute regionale,1564
 2025-10,Salute servizi,35953
-2025-10,Scuola,2711577
+2025-10,Scuola,2711511
 2025-10,Tutte,40101988
 2025-10,Università,808067
 2025-10,Utility,12745643
@@ -455,7 +455,7 @@ anno_mese,categoria,numero_transazioni
 2025-11,Salute locale,1236043
 2025-11,Salute regionale,1569
 2025-11,Salute servizi,40155
-2025-11,Scuola,2298856
+2025-11,Scuola,2298442
 2025-11,Tutte,36625404
 2025-11,Università,544208
 2025-11,Utility,12156732
@@ -475,7 +475,7 @@ anno_mese,categoria,numero_transazioni
 2025-12,Salute locale,1155023
 2025-12,Salute regionale,1812
 2025-12,Salute servizi,43883
-2025-12,Scuola,1167723
+2025-12,Scuola,1167432
 2025-12,Tutte,38174626
 2025-12,Università,558395
 2025-12,Utility,13226796
@@ -495,7 +495,7 @@ anno_mese,categoria,numero_transazioni
 2026-01,Salute locale,1290496
 2026-01,Salute regionale,6770
 2026-01,Salute servizi,50883
-2026-01,Scuola,2035027
+2026-01,Scuola,2033917
 2026-01,Tutte,42199699
 2026-01,Università,484681
 2026-01,Utility,12611988
@@ -515,7 +515,7 @@ anno_mese,categoria,numero_transazioni
 2026-02,Salute locale,1343453
 2026-02,Salute regionale,1496
 2026-02,Salute servizi,30885
-2026-02,Scuola,2431508
+2026-02,Scuola,2430563
 2026-02,Tutte,39287297
 2026-02,Università,535090
 2026-02,Utility,12188584
@@ -535,7 +535,7 @@ anno_mese,categoria,numero_transazioni
 2026-03,Salute locale,1370163
 2026-03,Salute regionale,2408
 2026-03,Salute servizi,35393
-2026-03,Scuola,2543508
+2026-03,Scuola,2543098
 2026-03,Tutte,41986197
 2026-03,Università,720872
 2026-03,Utility,15101636
@@ -555,7 +555,7 @@ anno_mese,categoria,numero_transazioni
 2026-04,Salute locale,1216247
 2026-04,Salute regionale,2536
 2026-04,Salute servizi,33620
-2026-04,Scuola,2169586
+2026-04,Scuola,2169475
 2026-04,Tutte,37378852
 2026-04,Università,538172
 2026-04,Utility,13254790
@@ -575,7 +575,7 @@ anno_mese,categoria,numero_transazioni
 2026-05,Salute locale,1276836
 2026-05,Salute regionale,1909
 2026-05,Salute servizi,33303
-2026-05,Scuola,1215854
+2026-05,Scuola,1215831
 2026-05,Tutte,42137811
 2026-05,Università,677059
 2026-05,Utility,14871051
@@ -595,7 +595,7 @@ anno_mese,categoria,numero_transazioni
 2026-06,Salute locale,1270485
 2026-06,Salute regionale,1423
 2026-06,Salute servizi,50857
-2026-06,Scuola,302497
+2026-06,Scuola,302411
 2026-06,Tutte,40657498
 2026-06,Università,436877
 2026-06,Utility,15004680
@@ -615,7 +615,7 @@ anno_mese,categoria,numero_transazioni
 2026-07,Salute locale,1293222
 2026-07,Salute regionale,3561
 2026-07,Salute servizi,39368
-2026-07,Scuola,319884
+2026-07,Scuola,319629
 2026-07,Tutte,41547823
 2026-07,Università,436993
 2026-07,Utility,14283975
@@ -635,7 +635,7 @@ anno_mese,categoria,numero_transazioni
 2026-08,Salute locale,1011912
 2026-08,Salute regionale,5478
 2026-08,Salute servizi,23582
-2026-08,Scuola,193713
+2026-08,Scuola,193684
 2026-08,Tutte,30574737
 2026-08,Università,500040
 2026-08,Utility,12869526
@@ -655,7 +655,7 @@ anno_mese,categoria,numero_transazioni
 2026-09,Salute locale,1330283
 2026-09,Salute regionale,1551
 2026-09,Salute servizi,30006
-2026-09,Scuola,1364018
+2026-09,Scuola,1363988
 2026-09,Tutte,45050146
 2026-09,Università,1168371
 2026-09,Utility,15186699
@@ -675,13 +675,13 @@ anno_mese,categoria,numero_transazioni
 2026-10,Salute locale,1320626
 2026-10,Salute regionale,405
 2026-10,Salute servizi,31655
-2026-10,Scuola,2710284
+2026-10,Scuola,2710060
 2026-10,Tutte,41824532
 2026-10,Università,751292
 2026-10,Utility,13686891
 2026-11,ACI,2741713
 2026-11,Altri enti territoriali,493153
-2026-11,Comuni,7319544
+2026-11,Comuni,7319545
 2026-11,Consorzi universitari,42455
 2026-11,Enti comunali,9482
 2026-11,Enti provinciali,82
@@ -695,27 +695,27 @@ anno_mese,categoria,numero_transazioni
 2026-11,Salute locale,1336209
 2026-11,Salute regionale,861
 2026-11,Salute servizi,36811
-2026-11,Scuola,2449205
-2026-11,Tutte,41050692
+2026-11,Scuola,2449116
+2026-11,Tutte,41050693
 2026-11,Università,605333
 2026-11,Utility,13658519
-2026-12,ACI,894437
-2026-12,Altri enti territoriali,183888
-2026-12,Comuni,3059699
-2026-12,Consorzi universitari,8813
-2026-12,Enti comunali,3453
-2026-12,Enti provinciali,44
-2026-12,Enti regionali,342
-2026-12,"Ordini, collegi e consigli professionali",39090
-2026-12,Province,53848
-2026-12,Pubbliche amministrazioni centrali,3257902
-2026-12,Regioni,149632
-2026-12,Ricerca,500
-2026-12,Salute centrale,146679
-2026-12,Salute locale,375137
-2026-12,Salute regionale,307
-2026-12,Salute servizi,12901
-2026-12,Scuola,565621
-2026-12,Tutte,14130786
-2026-12,Università,178238
-2026-12,Utility,5191563
+2026-12,ACI,1203486
+2026-12,Altri enti territoriali,225935
+2026-12,Comuni,3749007
+2026-12,Consorzi universitari,11062
+2026-12,Enti comunali,4135
+2026-12,Enti provinciali,52
+2026-12,Enti regionali,346
+2026-12,"Ordini, collegi e consigli professionali",50826
+2026-12,Province,72651
+2026-12,Pubbliche amministrazioni centrali,4094590
+2026-12,Regioni,193928
+2026-12,Ricerca,617
+2026-12,Salute centrale,186773
+2026-12,Salute locale,479934
+2026-12,Salute regionale,363
+2026-12,Salute servizi,16399
+2026-12,Scuola,708546
+2026-12,Tutte,17810941
+2026-12,Università,223096
+2026-12,Utility,6577794
