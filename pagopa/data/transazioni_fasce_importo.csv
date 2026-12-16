@@ -278,287 +278,287 @@ anno,categoria,fascia_importo,numero_transazioni
 2025,Utility,(50-100],45344994
 2025,Utility,(500-1000],3579397
 2025,Utility,>1000,2741886
-2026,ACI,(0-25],13906780
-2026,ACI,(100-200],12276538
-2026,ACI,(200-500],11930752
-2026,ACI,(25-50],4916780
-2026,ACI,(50-100],4021420
-2026,ACI,(500-1000],1222385
-2026,ACI,>1000,119304
-2026,Altri enti territoriali,(0-25],1515614
-2026,Altri enti territoriali,(100-200],1176558
-2026,Altri enti territoriali,(200-500],730572
-2026,Altri enti territoriali,(25-50],1380996
-2026,Altri enti territoriali,(50-100],1432353
-2026,Altri enti territoriali,(500-1000],140306
-2026,Altri enti territoriali,>1000,161609
-2026,Comuni,(0-25],9632299
-2026,Comuni,(100-200],15173658
-2026,Comuni,(200-500],7838552
-2026,Comuni,(25-50],14621383
-2026,Comuni,(50-100],18542389
-2026,Comuni,(500-1000],1621727
-2026,Comuni,>1000,1058179
-2026,Consorzi universitari,(0-25],65930
-2026,Consorzi universitari,(100-200],273689
-2026,Consorzi universitari,(200-500],38368
-2026,Consorzi universitari,(25-50],21419
-2026,Consorzi universitari,(50-100],17427
-2026,Consorzi universitari,(500-1000],4174
-2026,Consorzi universitari,>1000,4997
-2026,Enti comunali,(0-25],5164
-2026,Enti comunali,(100-200],26782
-2026,Enti comunali,(200-500],16909
-2026,Enti comunali,(25-50],24263
-2026,Enti comunali,(50-100],31263
-2026,Enti comunali,(500-1000],2403
-2026,Enti comunali,>1000,2051
-2026,Enti provinciali,(0-25],363
-2026,Enti provinciali,(100-200],616
-2026,Enti provinciali,(200-500],165
+2026,ACI,(0-25],13967447
+2026,ACI,(100-200],12332100
+2026,ACI,(200-500],11992607
+2026,ACI,(25-50],4934333
+2026,ACI,(50-100],4033394
+2026,ACI,(500-1000],1228285
+2026,ACI,>1000,119766
+2026,Altri enti territoriali,(0-25],1518459
+2026,Altri enti territoriali,(100-200],1182023
+2026,Altri enti territoriali,(200-500],734239
+2026,Altri enti territoriali,(25-50],1386084
+2026,Altri enti territoriali,(50-100],1438220
+2026,Altri enti territoriali,(500-1000],141068
+2026,Altri enti territoriali,>1000,162736
+2026,Comuni,(0-25],9673535
+2026,Comuni,(100-200],15290890
+2026,Comuni,(200-500],7888322
+2026,Comuni,(25-50],14695874
+2026,Comuni,(50-100],18672516
+2026,Comuni,(500-1000],1631522
+2026,Comuni,>1000,1064576
+2026,Consorzi universitari,(0-25],66326
+2026,Consorzi universitari,(100-200],274527
+2026,Consorzi universitari,(200-500],38510
+2026,Consorzi universitari,(25-50],21491
+2026,Consorzi universitari,(50-100],17496
+2026,Consorzi universitari,(500-1000],4186
+2026,Consorzi universitari,>1000,5011
+2026,Enti comunali,(0-25],5174
+2026,Enti comunali,(100-200],26897
+2026,Enti comunali,(200-500],17018
+2026,Enti comunali,(25-50],24372
+2026,Enti comunali,(50-100],31410
+2026,Enti comunali,(500-1000],2420
+2026,Enti comunali,>1000,2067
+2026,Enti provinciali,(0-25],367
+2026,Enti provinciali,(100-200],621
+2026,Enti provinciali,(200-500],166
 2026,Enti provinciali,(25-50],8
-2026,Enti provinciali,(50-100],145
+2026,Enti provinciali,(50-100],147
 2026,Enti provinciali,(500-1000],348
 2026,Enti provinciali,>1000,246
 2026,Enti regionali,(0-25],1592
 2026,Enti regionali,(100-200],140
 2026,Enti regionali,(200-500],83
 2026,Enti regionali,(25-50],15
-2026,Enti regionali,(50-100],49
+2026,Enti regionali,(50-100],50
 2026,Enti regionali,(500-1000],25
-2026,Enti regionali,>1000,138
-2026,"Ordini, collegi e consigli professionali",(0-25],622698
-2026,"Ordini, collegi e consigli professionali",(100-200],1208455
-2026,"Ordini, collegi e consigli professionali",(200-500],490471
-2026,"Ordini, collegi e consigli professionali",(25-50],350779
-2026,"Ordini, collegi e consigli professionali",(50-100],951111
-2026,"Ordini, collegi e consigli professionali",(500-1000],15273
-2026,"Ordini, collegi e consigli professionali",>1000,14254
-2026,Province,(0-25],175022
-2026,Province,(100-200],418761
-2026,Province,(200-500],203492
-2026,Province,(25-50],685272
-2026,Province,(50-100],505630
-2026,Province,(500-1000],40984
-2026,Province,>1000,29716
-2026,Pubbliche amministrazioni centrali,(0-25],51704044
-2026,Pubbliche amministrazioni centrali,(100-200],12372584
-2026,Pubbliche amministrazioni centrali,(200-500],10533883
-2026,Pubbliche amministrazioni centrali,(25-50],16401662
-2026,Pubbliche amministrazioni centrali,(50-100],19430474
-2026,Pubbliche amministrazioni centrali,(500-1000],4128912
-2026,Pubbliche amministrazioni centrali,>1000,2671640
-2026,Regioni,(0-25],1579750
-2026,Regioni,(100-200],2928820
-2026,Regioni,(200-500],2687420
-2026,Regioni,(25-50],1148535
-2026,Regioni,(50-100],1291736
-2026,Regioni,(500-1000],215315
-2026,Regioni,>1000,105073
-2026,Ricerca,(0-25],9836
-2026,Ricerca,(100-200],7654
-2026,Ricerca,(200-500],4494
-2026,Ricerca,(25-50],12552
-2026,Ricerca,(50-100],448
-2026,Ricerca,(500-1000],8146
-2026,Ricerca,>1000,3994
-2026,Salute centrale,(0-25],2662192
-2026,Salute centrale,(100-200],733265
-2026,Salute centrale,(200-500],131129
-2026,Salute centrale,(25-50],2397790
-2026,Salute centrale,(50-100],374229
-2026,Salute centrale,(500-1000],14912
-2026,Salute centrale,>1000,32854
-2026,Salute locale,(0-25],5946298
-2026,Salute locale,(100-200],989008
-2026,Salute locale,(200-500],177017
-2026,Salute locale,(25-50],5872335
-2026,Salute locale,(50-100],1579927
-2026,Salute locale,(500-1000],29697
-2026,Salute locale,>1000,43549
-2026,Salute regionale,(0-25],28379
+2026,Enti regionali,>1000,139
+2026,"Ordini, collegi e consigli professionali",(0-25],625708
+2026,"Ordini, collegi e consigli professionali",(100-200],1209687
+2026,"Ordini, collegi e consigli professionali",(200-500],490902
+2026,"Ordini, collegi e consigli professionali",(25-50],351986
+2026,"Ordini, collegi e consigli professionali",(50-100],953010
+2026,"Ordini, collegi e consigli professionali",(500-1000],15316
+2026,"Ordini, collegi e consigli professionali",>1000,14275
+2026,Province,(0-25],175664
+2026,Province,(100-200],420565
+2026,Province,(200-500],204509
+2026,Province,(25-50],688079
+2026,Province,(50-100],507868
+2026,Province,(500-1000],41183
+2026,Province,>1000,29922
+2026,Pubbliche amministrazioni centrali,(0-25],51907851
+2026,Pubbliche amministrazioni centrali,(100-200],12412553
+2026,Pubbliche amministrazioni centrali,(200-500],10567043
+2026,Pubbliche amministrazioni centrali,(25-50],16464940
+2026,Pubbliche amministrazioni centrali,(50-100],19511488
+2026,Pubbliche amministrazioni centrali,(500-1000],4139389
+2026,Pubbliche amministrazioni centrali,>1000,2680731
+2026,Regioni,(0-25],1584387
+2026,Regioni,(100-200],2936750
+2026,Regioni,(200-500],2696601
+2026,Regioni,(25-50],1151833
+2026,Regioni,(50-100],1294678
+2026,Regioni,(500-1000],216134
+2026,Regioni,>1000,105511
+2026,Ricerca,(0-25],9857
+2026,Ricerca,(100-200],7656
+2026,Ricerca,(200-500],4501
+2026,Ricerca,(25-50],12567
+2026,Ricerca,(50-100],449
+2026,Ricerca,(500-1000],8149
+2026,Ricerca,>1000,3999
+2026,Salute centrale,(0-25],2672493
+2026,Salute centrale,(100-200],736643
+2026,Salute centrale,(200-500],131653
+2026,Salute centrale,(25-50],2408004
+2026,Salute centrale,(50-100],375426
+2026,Salute centrale,(500-1000],14969
+2026,Salute centrale,>1000,32991
+2026,Salute locale,(0-25],5969345
+2026,Salute locale,(100-200],993607
+2026,Salute locale,(200-500],177825
+2026,Salute locale,(25-50],5898928
+2026,Salute locale,(50-100],1586509
+2026,Salute locale,(500-1000],29856
+2026,Salute locale,>1000,43739
+2026,Salute regionale,(0-25],28589
 2026,Salute regionale,(100-200],14
 2026,Salute regionale,(200-500],20
 2026,Salute regionale,(25-50],28
 2026,Salute regionale,(50-100],12
 2026,Salute regionale,(500-1000],60
-2026,Salute regionale,>1000,388
-2026,Salute servizi,(0-25],118426
-2026,Salute servizi,(100-200],39944
-2026,Salute servizi,(200-500],49536
-2026,Salute servizi,(25-50],70857
-2026,Salute servizi,(50-100],44349
-2026,Salute servizi,(500-1000],22558
-2026,Salute servizi,>1000,70005
-2026,Scuola,(0-25],10327960
-2026,Scuola,(100-200],1688956
-2026,Scuola,(200-500],1267998
-2026,Scuola,(25-50],3412263
-2026,Scuola,(50-100],1688235
-2026,Scuola,(500-1000],153777
-2026,Scuola,>1000,27370
-2026,Tutte,(0-25],115085210
-2026,Tutte,(100-200],92467666
-2026,Tutte,(200-500],56463745
-2026,Tutte,(25-50],81302894
-2026,Tutte,(50-100],99059973
-2026,Tutte,(500-1000],12412280
-2026,Tutte,>1000,7936091
-2026,Università,(0-25],1056019
-2026,Università,(100-200],1772000
-2026,Università,(200-500],1343222
-2026,Università,(25-50],850530
-2026,Università,(50-100],478529
-2026,Università,(500-1000],984848
-2026,Università,>1000,660445
-2026,Utility,(0-25],15721187
-2026,Utility,(100-200],41360034
-2026,Utility,(200-500],18986503
-2026,Utility,(25-50],29125218
-2026,Utility,(50-100],48656414
-2026,Utility,(500-1000],3795359
-2026,Utility,>1000,2925936
-Complessivo,ACI,(0-25],85432556
-Complessivo,ACI,(100-200],92585558
-Complessivo,ACI,(200-500],82717798
-Complessivo,ACI,(25-50],33882219
-Complessivo,ACI,(50-100],26311903
-Complessivo,ACI,(500-1000],8103762
-Complessivo,ACI,>1000,677006
-Complessivo,Altri enti territoriali,(0-25],6232044
-Complessivo,Altri enti territoriali,(100-200],5513058
-Complessivo,Altri enti territoriali,(200-500],3333873
-Complessivo,Altri enti territoriali,(25-50],6872679
-Complessivo,Altri enti territoriali,(50-100],6672016
-Complessivo,Altri enti territoriali,(500-1000],559976
-Complessivo,Altri enti territoriali,>1000,652225
-Complessivo,Comuni,(0-25],44223455
-Complessivo,Comuni,(100-200],64039229
-Complessivo,Comuni,(200-500],33221982
-Complessivo,Comuni,(25-50],70663109
-Complessivo,Comuni,(50-100],88160565
-Complessivo,Comuni,(500-1000],6719623
-Complessivo,Comuni,>1000,4358140
-Complessivo,Consorzi universitari,(0-25],298656
-Complessivo,Consorzi universitari,(100-200],1115016
-Complessivo,Consorzi universitari,(200-500],169146
-Complessivo,Consorzi universitari,(25-50],94520
-Complessivo,Consorzi universitari,(50-100],77662
-Complessivo,Consorzi universitari,(500-1000],24972
-Complessivo,Consorzi universitari,>1000,20592
-Complessivo,Enti comunali,(0-25],167744
-Complessivo,Enti comunali,(100-200],223078
-Complessivo,Enti comunali,(200-500],98348
-Complessivo,Enti comunali,(25-50],239142
-Complessivo,Enti comunali,(50-100],290037
-Complessivo,Enti comunali,(500-1000],14230
-Complessivo,Enti comunali,>1000,12115
+2026,Salute regionale,>1000,389
+2026,Salute servizi,(0-25],118752
+2026,Salute servizi,(100-200],40170
+2026,Salute servizi,(200-500],49930
+2026,Salute servizi,(25-50],71156
+2026,Salute servizi,(50-100],44568
+2026,Salute servizi,(500-1000],22694
+2026,Salute servizi,>1000,70353
+2026,Scuola,(0-25],10362490
+2026,Scuola,(100-200],1695905
+2026,Scuola,(200-500],1274998
+2026,Scuola,(25-50],3419259
+2026,Scuola,(50-100],1693741
+2026,Scuola,(500-1000],154403
+2026,Scuola,>1000,27421
+2026,Tutte,(0-25],115532543
+2026,Tutte,(100-200],92929932
+2026,Tutte,(200-500],56719627
+2026,Tutte,(25-50],81635530
+2026,Tutte,(50-100],99554618
+2026,Tutte,(500-1000],12468575
+2026,Tutte,>1000,7977034
+2026,Università,(0-25],1059630
+2026,Università,(100-200],1778321
+2026,Università,(200-500],1354058
+2026,Università,(25-50],853659
+2026,Università,(50-100],481161
+2026,Università,(500-1000],995452
+2026,Università,>1000,666762
+2026,Utility,(0-25],15779160
+2026,Utility,(100-200],41570354
+2026,Utility,(200-500],19063000
+2026,Utility,(25-50],29242617
+2026,Utility,(50-100],48898430
+2026,Utility,(500-1000],3811896
+2026,Utility,>1000,2941990
+Complessivo,ACI,(0-25],85493223
+Complessivo,ACI,(100-200],92641120
+Complessivo,ACI,(200-500],82779653
+Complessivo,ACI,(25-50],33899772
+Complessivo,ACI,(50-100],26323877
+Complessivo,ACI,(500-1000],8109662
+Complessivo,ACI,>1000,677468
+Complessivo,Altri enti territoriali,(0-25],6234889
+Complessivo,Altri enti territoriali,(100-200],5518523
+Complessivo,Altri enti territoriali,(200-500],3337540
+Complessivo,Altri enti territoriali,(25-50],6877767
+Complessivo,Altri enti territoriali,(50-100],6677883
+Complessivo,Altri enti territoriali,(500-1000],560738
+Complessivo,Altri enti territoriali,>1000,653352
+Complessivo,Comuni,(0-25],44264691
+Complessivo,Comuni,(100-200],64156461
+Complessivo,Comuni,(200-500],33271752
+Complessivo,Comuni,(25-50],70737600
+Complessivo,Comuni,(50-100],88290692
+Complessivo,Comuni,(500-1000],6729418
+Complessivo,Comuni,>1000,4364537
+Complessivo,Consorzi universitari,(0-25],299052
+Complessivo,Consorzi universitari,(100-200],1115854
+Complessivo,Consorzi universitari,(200-500],169288
+Complessivo,Consorzi universitari,(25-50],94592
+Complessivo,Consorzi universitari,(50-100],77731
+Complessivo,Consorzi universitari,(500-1000],24984
+Complessivo,Consorzi universitari,>1000,20606
+Complessivo,Enti comunali,(0-25],167754
+Complessivo,Enti comunali,(100-200],223193
+Complessivo,Enti comunali,(200-500],98457
+Complessivo,Enti comunali,(25-50],239251
+Complessivo,Enti comunali,(50-100],290184
+Complessivo,Enti comunali,(500-1000],14247
+Complessivo,Enti comunali,>1000,12131
 Complessivo,Enti donazioni,(0-25],13707
 Complessivo,Enti donazioni,(100-200],189
 Complessivo,Enti donazioni,(25-50],2400
 Complessivo,Enti donazioni,(50-100],857
-Complessivo,Enti provinciali,(0-25],9439
-Complessivo,Enti provinciali,(100-200],3565
-Complessivo,Enti provinciali,(200-500],2668
+Complessivo,Enti provinciali,(0-25],9443
+Complessivo,Enti provinciali,(100-200],3570
+Complessivo,Enti provinciali,(200-500],2669
 Complessivo,Enti provinciali,(25-50],14154
-Complessivo,Enti provinciali,(50-100],11747
+Complessivo,Enti provinciali,(50-100],11749
 Complessivo,Enti provinciali,(500-1000],1753
 Complessivo,Enti provinciali,>1000,1506
 Complessivo,Enti regionali,(0-25],21762
 Complessivo,Enti regionali,(100-200],362
 Complessivo,Enti regionali,(200-500],351
 Complessivo,Enti regionali,(25-50],118
-Complessivo,Enti regionali,(50-100],245
+Complessivo,Enti regionali,(50-100],246
 Complessivo,Enti regionali,(500-1000],153
-Complessivo,Enti regionali,>1000,776
-Complessivo,"Ordini, collegi e consigli professionali",(0-25],3058346
-Complessivo,"Ordini, collegi e consigli professionali",(100-200],7155980
-Complessivo,"Ordini, collegi e consigli professionali",(200-500],2662299
-Complessivo,"Ordini, collegi e consigli professionali",(25-50],1778047
-Complessivo,"Ordini, collegi e consigli professionali",(50-100],5450128
-Complessivo,"Ordini, collegi e consigli professionali",(500-1000],72433
-Complessivo,"Ordini, collegi e consigli professionali",>1000,68391
-Complessivo,Province,(0-25],1024806
-Complessivo,Province,(100-200],2232464
-Complessivo,Province,(200-500],1006065
-Complessivo,Province,(25-50],3853505
-Complessivo,Province,(50-100],2536134
-Complessivo,Province,(500-1000],194171
-Complessivo,Province,>1000,140227
-Complessivo,Pubbliche amministrazioni centrali,(0-25],249491498
-Complessivo,Pubbliche amministrazioni centrali,(100-200],56977962
-Complessivo,Pubbliche amministrazioni centrali,(200-500],51665482
-Complessivo,Pubbliche amministrazioni centrali,(25-50],73191456
-Complessivo,Pubbliche amministrazioni centrali,(50-100],90805207
-Complessivo,Pubbliche amministrazioni centrali,(500-1000],19469778
-Complessivo,Pubbliche amministrazioni centrali,>1000,12530453
-Complessivo,Regioni,(0-25],7925516
-Complessivo,Regioni,(100-200],18029614
-Complessivo,Regioni,(200-500],15638471
-Complessivo,Regioni,(25-50],6426574
-Complessivo,Regioni,(50-100],6887608
-Complessivo,Regioni,(500-1000],1190320
-Complessivo,Regioni,>1000,505387
-Complessivo,Ricerca,(0-25],55478
-Complessivo,Ricerca,(100-200],21892
-Complessivo,Ricerca,(200-500],16417
-Complessivo,Ricerca,(25-50],14202
-Complessivo,Ricerca,(50-100],2688
-Complessivo,Ricerca,(500-1000],22022
-Complessivo,Ricerca,>1000,11477
-Complessivo,Salute centrale,(0-25],11747993
-Complessivo,Salute centrale,(100-200],3169634
-Complessivo,Salute centrale,(200-500],557449
-Complessivo,Salute centrale,(25-50],9063908
-Complessivo,Salute centrale,(50-100],1785862
-Complessivo,Salute centrale,(500-1000],67175
-Complessivo,Salute centrale,>1000,148241
-Complessivo,Salute locale,(0-25],25926530
-Complessivo,Salute locale,(100-200],4369859
-Complessivo,Salute locale,(200-500],726956
-Complessivo,Salute locale,(25-50],22073474
-Complessivo,Salute locale,(50-100],6889841
-Complessivo,Salute locale,(500-1000],136297
-Complessivo,Salute locale,>1000,188752
-Complessivo,Salute regionale,(0-25],169488
+Complessivo,Enti regionali,>1000,777
+Complessivo,"Ordini, collegi e consigli professionali",(0-25],3061356
+Complessivo,"Ordini, collegi e consigli professionali",(100-200],7157212
+Complessivo,"Ordini, collegi e consigli professionali",(200-500],2662730
+Complessivo,"Ordini, collegi e consigli professionali",(25-50],1779254
+Complessivo,"Ordini, collegi e consigli professionali",(50-100],5452027
+Complessivo,"Ordini, collegi e consigli professionali",(500-1000],72476
+Complessivo,"Ordini, collegi e consigli professionali",>1000,68412
+Complessivo,Province,(0-25],1025448
+Complessivo,Province,(100-200],2234268
+Complessivo,Province,(200-500],1007082
+Complessivo,Province,(25-50],3856312
+Complessivo,Province,(50-100],2538372
+Complessivo,Province,(500-1000],194370
+Complessivo,Province,>1000,140433
+Complessivo,Pubbliche amministrazioni centrali,(0-25],249695305
+Complessivo,Pubbliche amministrazioni centrali,(100-200],57017931
+Complessivo,Pubbliche amministrazioni centrali,(200-500],51698642
+Complessivo,Pubbliche amministrazioni centrali,(25-50],73254734
+Complessivo,Pubbliche amministrazioni centrali,(50-100],90886221
+Complessivo,Pubbliche amministrazioni centrali,(500-1000],19480255
+Complessivo,Pubbliche amministrazioni centrali,>1000,12539544
+Complessivo,Regioni,(0-25],7930153
+Complessivo,Regioni,(100-200],18037544
+Complessivo,Regioni,(200-500],15647652
+Complessivo,Regioni,(25-50],6429872
+Complessivo,Regioni,(50-100],6890550
+Complessivo,Regioni,(500-1000],1191139
+Complessivo,Regioni,>1000,505825
+Complessivo,Ricerca,(0-25],55499
+Complessivo,Ricerca,(100-200],21894
+Complessivo,Ricerca,(200-500],16424
+Complessivo,Ricerca,(25-50],14217
+Complessivo,Ricerca,(50-100],2689
+Complessivo,Ricerca,(500-1000],22025
+Complessivo,Ricerca,>1000,11482
+Complessivo,Salute centrale,(0-25],11758294
+Complessivo,Salute centrale,(100-200],3173012
+Complessivo,Salute centrale,(200-500],557973
+Complessivo,Salute centrale,(25-50],9074122
+Complessivo,Salute centrale,(50-100],1787059
+Complessivo,Salute centrale,(500-1000],67232
+Complessivo,Salute centrale,>1000,148378
+Complessivo,Salute locale,(0-25],25949577
+Complessivo,Salute locale,(100-200],4374458
+Complessivo,Salute locale,(200-500],727764
+Complessivo,Salute locale,(25-50],22100067
+Complessivo,Salute locale,(50-100],6896423
+Complessivo,Salute locale,(500-1000],136456
+Complessivo,Salute locale,>1000,188942
+Complessivo,Salute regionale,(0-25],169698
 Complessivo,Salute regionale,(100-200],1156
 Complessivo,Salute regionale,(200-500],708
 Complessivo,Salute regionale,(25-50],1321
 Complessivo,Salute regionale,(50-100],90
 Complessivo,Salute regionale,(500-1000],634
-Complessivo,Salute regionale,>1000,2616
-Complessivo,Salute servizi,(0-25],571197
-Complessivo,Salute servizi,(100-200],210747
-Complessivo,Salute servizi,(200-500],241238
-Complessivo,Salute servizi,(25-50],364246
-Complessivo,Salute servizi,(50-100],248281
-Complessivo,Salute servizi,(500-1000],107223
-Complessivo,Salute servizi,>1000,376298
-Complessivo,Scuola,(0-25],48918487
-Complessivo,Scuola,(100-200],8125356
-Complessivo,Scuola,(200-500],5400055
-Complessivo,Scuola,(25-50],14838575
-Complessivo,Scuola,(50-100],8097648
-Complessivo,Scuola,(500-1000],715000
-Complessivo,Scuola,>1000,131579
-Complessivo,Tutte,(0-25],573826533
-Complessivo,Tutte,(100-200],465083689
-Complessivo,Tutte,(200-500],292015328
-Complessivo,Tutte,(25-50],408042060
-Complessivo,Tutte,(50-100],471809517
-Complessivo,Tutte,(500-1000],60939246
-Complessivo,Tutte,>1000,36719631
-Complessivo,Università,(0-25],6237616
-Complessivo,Università,(100-200],10411803
-Complessivo,Università,(200-500],8024501
-Complessivo,Università,(25-50],4998157
-Complessivo,Università,(50-100],3188943
-Complessivo,Università,(500-1000],6676900
-Complessivo,Università,>1000,3887429
-Complessivo,Utility,(0-25],82294270
-Complessivo,Utility,(100-200],190876036
-Complessivo,Utility,(200-500],86498047
-Complessivo,Utility,(25-50],159659772
-Complessivo,Utility,(50-100],224377617
-Complessivo,Utility,(500-1000],16851527
-Complessivo,Utility,>1000,13001804
+Complessivo,Salute regionale,>1000,2617
+Complessivo,Salute servizi,(0-25],571523
+Complessivo,Salute servizi,(100-200],210973
+Complessivo,Salute servizi,(200-500],241632
+Complessivo,Salute servizi,(25-50],364545
+Complessivo,Salute servizi,(50-100],248500
+Complessivo,Salute servizi,(500-1000],107359
+Complessivo,Salute servizi,>1000,376646
+Complessivo,Scuola,(0-25],48953017
+Complessivo,Scuola,(100-200],8132305
+Complessivo,Scuola,(200-500],5407055
+Complessivo,Scuola,(25-50],14845571
+Complessivo,Scuola,(50-100],8103154
+Complessivo,Scuola,(500-1000],715626
+Complessivo,Scuola,>1000,131630
+Complessivo,Tutte,(0-25],574273866
+Complessivo,Tutte,(100-200],465545955
+Complessivo,Tutte,(200-500],292271210
+Complessivo,Tutte,(25-50],408374696
+Complessivo,Tutte,(50-100],472304162
+Complessivo,Tutte,(500-1000],60995541
+Complessivo,Tutte,>1000,36760574
+Complessivo,Università,(0-25],6241227
+Complessivo,Università,(100-200],10418124
+Complessivo,Università,(200-500],8035337
+Complessivo,Università,(25-50],5001286
+Complessivo,Università,(50-100],3191575
+Complessivo,Università,(500-1000],6687504
+Complessivo,Università,>1000,3893746
+Complessivo,Utility,(0-25],82352243
+Complessivo,Utility,(100-200],191086356
+Complessivo,Utility,(200-500],86574544
+Complessivo,Utility,(25-50],159777171
+Complessivo,Utility,(50-100],224619633
+Complessivo,Utility,(500-1000],16868064
+Complessivo,Utility,>1000,13017858
